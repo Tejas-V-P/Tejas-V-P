@@ -1039,11 +1039,11 @@
       </g>
 
       <text font-family="'Inter Tight', sans-serif" font-size="13" font-weight="500" fill="#e6edf3" font-style="italic">
-        <tspan x="58" y="116">“There are only two hard things in</tspan><tspan x="58" y="136">Computer Science: cache invalidation and</tspan><tspan x="58" y="156">naming things.”</tspan>
+        <tspan x="58" y="116">“Programs must be written for people to</tspan><tspan x="58" y="136">read, and only incidentally for machines</tspan><tspan x="58" y="156">to execute.”</tspan>
       </text>
 
       <text x="416" y="194" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="600" fill="#8b949e" letter-spacing="0.5">
-        — Phil Karlton
+        — Harold Abelson
       </text>
 
       <circle cx="418" cy="62" r="3" fill="#c5ff4a" opacity="0.9" />
